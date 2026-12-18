@@ -1,0 +1,74 @@
+<section id="sim-fiyat" lang="tr" data-transition="fade">
+<svg class="bg" width="1920" height="1080" viewBox="0 0 1920 1080" aria-label="Dekoratif zemin: sıcak kâğıt rengi, kenarlarda pastel lekeler, hafif gren"><defs><filter id="bl-sim-fiyat" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="110"/></filter><filter id="gr-sim-fiyat" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 0.24  0 0 0 0 0.2  0 0 0 0 0.16  0 0 0 0.9 -0.32"/></filter></defs><rect width="1920" height="1080" fill="#FBF7F1"/><g filter="url(#bl-sim-fiyat)" opacity="0.85"><ellipse cx="1880" cy="1060" rx="480" ry="280" fill="#CDEBDD"/><ellipse cx="40" cy="60" rx="380" ry="220" fill="#E3D4FF"/></g><rect width="1920" height="1080" filter="url(#gr-sim-fiyat)" opacity="0.55"/></svg>
+<div class="logo logo-sm"><svg class="mk" width="16" height="26" viewBox="0 0 16 26" aria-label="Insiyan işareti"><path transform="scale(0.6667)" d="M4.5 0 H19.5 Q24 0 24 4.5 C24 12 18 13.5 18 19.5 C18 25.5 24 27 24 34.5 Q24 39 19.5 39 H4.5 Q0 39 0 34.5 C0 27 6 25.5 6 19.5 C6 13.5 0 12 0 4.5 Q0 0 4.5 0 Z" fill="#2E4FD8"/></svg><p>insiyan</p></div>
+<h2>Kararı sahaya çıkmadan simüle edin.</h2>
+<div class="tabs rise"><p class="tabs-lbl">Dijital ikizler, her senaryo:</p><p class="tab"><a href="#simule">Mağaza rafı</a></p><p class="tab"><a href="#sim-reklam">Reklam filmi</a></p><p class="tab tab-on"><a href="#sim-fiyat">Fiyat</a></p><p class="tab"><a href="#sim-akis">Uygulama akışı</a></p><p class="tab"><a href="#sim-secim">Seçim mesajı</a></p></div>
+<div class="live-bg"></div>
+<div class="sim sim-live">
+<div class="results2"><div class="r2 rise" style="--i:2"><div class="r2-top"><p class="r2-lbl">₺49 · satın alır</p><p class="r2-n r2-a">%58</p></div><div class="bar"><div class="bar-fill grow" style="width:406px; background:#2E4FD8"></div></div></div><div class="r2 rise" style="--i:3"><div class="r2-top"><p class="r2-lbl">₺59 · satın alır</p><p class="r2-n">%22</p></div><div class="bar"><div class="bar-fill grow" style="width:154px; background:#8FB3FF"></div></div></div><div class="quote rise" style="--i:4"><p class="q-say">“49 lira makul; 59 olursa marketin kendi markasını alırım.”</p></div></div>
+</div>
+<x-embed class="live-scene" style="position:absolute; left:128px; top:357px; width:900px; height:540px"><!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}
+body{width:900px;height:540px;overflow:hidden;background:transparent;font-family:Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#fff}
+#s{position:relative;width:900px;height:540px;border-radius:28px;overflow:hidden;background:linear-gradient(150deg,#0B1024 0%,#1C34A6 48%,#6C6BE8 74%,#FF9A66 100%)}
+.gl{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,211,120,.55),rgba(255,211,120,0) 68%);left:290px;top:30px;animation:br 5s ease-in-out infinite alternate}
+@keyframes br{to{transform:scale(1.18) translateY(-16px)}}
+#b{position:absolute;left:452px;top:84px;animation:fl 4s ease-in-out infinite alternate}
+@keyframes fl{from{transform:rotate(-3deg)}to{transform:translateY(-12px) rotate(3deg)}}
+canvas{position:absolute;left:0;top:0;width:900px;height:540px}
+.top{position:absolute;left:28px;top:26px;display:flex;gap:12px}
+.pl{font-size:24px;font-weight:600;line-height:30px;padding:7px 16px;border-radius:99px;background:rgba(11,16,36,.5)}
+.lv{background:#D92D4A}
+#p{position:absolute;right:28px;top:26px;font-size:30px;font-weight:700;line-height:36px;padding:8px 20px;border-radius:99px;background:#fff;color:#1C34A6}
+.slot{position:absolute;left:28px;top:92px;width:390px;height:222px;border-radius:26px;background:rgba(11,16,36,.55);border:1px solid rgba(255,255,255,.2)}
+.win{height:140px;margin:10px 18px 0;overflow:hidden;display:flex;justify-content:center;font-size:124px;font-weight:700;line-height:140px;font-variant-numeric:tabular-nums}
+.win div{width:88px;text-align:center}.win div+div{width:82px}
+.rl{will-change:transform}
+.rl i{display:block;height:140px;font-style:normal}
+.tk{position:absolute;left:18px;right:18px;bottom:12px;display:flex;justify-content:space-between}
+.tk b{width:64px;text-align:center;font-size:24px;line-height:36px;font-weight:600;color:#C9D6FF;border-radius:99px;transition:background .5s,color .5s}
+.tk b.on{background:#FF9A66;color:#0B1024}
+#c{position:absolute;left:28px;bottom:24px;width:610px;height:178px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:8px}
+.m{flex:none;font-size:24px;line-height:30px;padding:10px 18px;border-radius:24px;background:rgba(11,16,36,.6);white-space:nowrap}
+.in{animation:in .45s cubic-bezier(.2,0,0,1)}
+@keyframes in{from{opacity:0;transform:translateY(30px)}}
+@media (prefers-reduced-motion:reduce){.gl,#b,.in{animation:none}}
+</style></head><body><div id="s"><div class="gl"></div>
+<svg id="b" width="150" height="390" viewBox="0 0 150 390"><rect x="54" y="4" width="42" height="30" rx="7" fill="#2E4FD8"/><path d="M58 32H92V78C92 108 136 116 136 164V350Q136 382 104 382H46Q14 382 14 350V164C14 116 58 108 58 78Z" fill="#FFE58A" stroke="#FFF6CF" stroke-width="4"/><path d="M20 190H130V350Q130 376 104 376H46Q20 376 20 350Z" fill="#FFD23F"/><rect x="14" y="196" width="122" height="112" fill="#FFFDF4"/><circle cx="75" cy="252" r="38" fill="#FFD23F"/><circle cx="75" cy="252" r="30" fill="#FFF3B8"/><path d="M75 224V280M47 252H103M55 232L95 272M95 232L55 272" stroke="#FFD23F" stroke-width="5"/><path d="M32 168C32 140 60 128 66 108" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".8"/></svg>
+<canvas id="k" width="1800" height="1080"></canvas>
+<div class="top"><p class="pl lv">● CANLI</p><p class="pl">Limonata · 6’lı</p></div><p id="p"></p>
+<div class="slot"><div class="win"><div>₺</div><div class="rl" id="t"></div><div class="rl" id="u"></div></div><div class="tk" id="r"></div></div>
+<div id="c"></div></div><script>
+const $=i=>document.getElementById(i),H=140,T=4.2,R=[39,44,49,54,59],
+S=[{p:49,t:'%58 alır',e:'😍🙂❤️👍😍🛍️',c:['😍 49 lira makul','🛍️ Sepete attım','🙂 Bu fiyata alınır']},
+{p:59,t:'%22 alır',e:'😠😐🙁👎😠💸',c:['😠 59 pahalı geldi','👎 Marketin kendi markasını alırım','🙁 Kampanya beklerim']},
+{p:39,t:'%71 alır, kâr düşer',e:'😍🔥🛍️❤️🤔🤩',c:['🤩 Hemen iki tane alırım','🔥 Çok iyi fiyat','🤔 Bu kadar ucuz, kalitesi nasıl?']},
+{p:54,t:'%37 alır',e:'😐🤔🙁🙂😐💸',c:['😐 Biraz düşünürüm','💸 Sınırda kaldı','🙂 Tek paket alırım belki']}];
+const strip=n=>Array.from({length:n},(_,i)=>'<i>'+i%10+'</i>').join('');
+$('t').innerHTML=strip(10);$('u').innerHTML=strip(30);
+$('r').innerHTML=R.map(p=>'<b>₺'+p+'</b>').join('');
+const x=$('k').getContext('2d'),cache={},rnd=(a,b)=>a+Math.random()*(b-a);
+function glyph(e){if(!cache[e]){const c=document.createElement('canvas');c.width=c.height=160;const g=c.getContext('2d');g.font='124px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(e,80,86);cache[e]=c}return cache[e]}
+const seg=new Intl.Segmenter('tr',{granularity:'grapheme'});S.forEach(s=>s.e=[...seg.segment(s.e)].map(g=>g.segment));
+let ps=[],cur=-1,next=0,said=0,from=[5,14],to=[4,19],raf=0,t0=0,last=0;
+function spawn(s,now,wide){ps.push({g:glyph(s.e[Math.random()*s.e.length|0]),x:wide?rnd(600,860):rnd(690,850),b:now,d:rnd(2.4,3.8),z:wide?rnd(60,104):rnd(44,76),w:rnd(14,38),f:rnd(1.6,3),o:rnd(0,6.3),h:rnd(400,560)})}
+function draw(now){x.setTransform(2,0,0,2,0,0);x.clearRect(0,0,900,540);ps=ps.filter(q=>now-q.b<q.d);
+for(const q of ps){const a=now-q.b,k=a/q.d;if(a<0)continue;const pop=a<.18?a/.18*1.25:a<.32?1.25-(a-.18)/.14*.25:1,z=q.z*pop*(1-.25*k);
+x.globalAlpha=k>.65?(1-k)/.35:1;x.save();x.translate(q.x+Math.sin(a*q.f+q.o)*q.w,510-q.h*(1-Math.pow(1-k,1.5)));x.rotate(Math.sin(a*q.f+q.o)*.22);x.drawImage(q.g,-z/2,-z/2,z,z);x.restore()}x.globalAlpha=1}
+function say(m){const d=document.createElement('p');d.className='m in';d.textContent=m;$('c').append(d);while($('c').children.length>3)$('c').firstChild.remove()}
+const reel=(i,v)=>$(i).style.transform='translateY('+-v*H+'px)';
+function scene(i,now){const s=S[i],up=i&&s.p>S[(i+3)%4].p,u=s.p%10;from=[to[0],to[1]%10+(up?0:20)];to=[s.p/10|0,up?u+20:u];
+$('p').textContent=s.t;[...$('r').children].forEach((b,j)=>b.classList.toggle('on',R[j]==s.p));said=0;for(let j=0;j<12;j++)spawn(s,now+.5+j*.06,1)}
+function frame(ms){const now=ms/1000;if(!t0||now-last>1){t0=now-(cur<0?0:cur*T);ps=[];next=now}last=now;const e=now-t0,i=Math.floor(e/T)%4,l=e%T;
+if(i!=cur){cur=i;scene(i,now)}
+const z=(a,d)=>{const k=Math.min(1,a/d);return 1-Math.pow(1-k,4)};reel('t',from[0]+(to[0]-from[0])*z(l,.9));reel('u',from[1]+(to[1]-from[1])*z(l,1.5));
+if(said<3&&l>.7+said*1.05)say(S[i].c[said++]);
+while(next<now){spawn(S[i],now);next+=rnd(.1,.24)}
+draw(now);raf=requestAnimationFrame(frame)}
+function still(){cancelAnimationFrame(raf);ps=[];$('c').innerHTML='';cur=0;to=[4,9];scene(0,0);reel('t',4);reel('u',9);S[0].c.forEach(say);ps=[];
+for(let j=0;j<14;j++){spawn(S[0],0,j%2);const q=ps[j];q.b=-q.d*(.08+j*.06)}draw(0)}
+const mq=matchMedia('(prefers-reduced-motion: reduce)'),go=()=>{still();if(!mq.matches){cur=-1;t0=0;to=[5,14];raf=requestAnimationFrame(n=>{$('c').innerHTML='';frame(n)})}};
+mq.addEventListener('change',go);go();
+</script></body></html></x-embed>
+<aside>Fiyat simülasyonu: aynı ürün, beş fiyat. Ekran canlı yayın gibi: fiyat slot gibi dönerken ikizler anında yorum yazıyor, tepkileri emoji olarak yükseliyor. 39 TL en çok satıyor ama kârı eritiyor; 59 TL’de alıcıların çoğu kaçıyor. En iyi nokta 49 TL: %58 satın alma. Her tepkinin arkasında o ikizin gerekçesi var, örneğin “59 olursa marketin kendi markasını alırım.” Veriler temsilidir.</aside>
+</section>
